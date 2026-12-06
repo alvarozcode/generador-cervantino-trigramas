@@ -1,0 +1,19 @@
+# Generados por Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Material de la asignatura (no es mío, no se redistribuye)
+GeneradorCervantino.pdf
+Tema*.pdf
+Recursos Tema 3/
+Recursos Tema 4/
+informe_ejemplo.pdf
+
+# Notas personales
+NOTAS_INFORME.md
+
+# Ficheros temporales de Word
+~$*
+
+# Versión editable del informe (solo se entrega el PDF)
+Informe_GeneradorCervantino.docx
